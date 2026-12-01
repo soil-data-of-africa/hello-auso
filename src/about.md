@@ -11,6 +11,10 @@ Prompt action to provide accurate, site-specific soil data will enable tailored 
 
 The Africa Union Soil Observatory (AUSO) facilitates the collection and use of soil information for decision making at all levels.
 
+## AUSO is under development
+
+These pages are a prototype of AUSO portal currently under development. We welcome your feedback and ideas. Use the commenting section at the [bottom of each page](#quarto-html-after-body) to add your suggestions.
+
 ## About the AUSO project
 
 AUSO is been initiated as part of a European Commission project for Developing African Union Soil Observatory (AUSO) [Project: 101218840 — AUSO — HORIZON-MISS-2024-SOIL-01](https://cordis.europa.eu/project/id/101218840).

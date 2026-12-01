@@ -14,5 +14,5 @@ listing:
 
 # Data catalogue
 
-The catalogue contains datasets produced by or relevant to AUSO.
+The catalogue contains datasets produced by or relevant to AUSO. Use the comment section at the bottom of this page to suggest new content for the catalogue (or updates to existing content).
 

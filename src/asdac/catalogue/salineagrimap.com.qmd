@@ -1,0 +1,20 @@
+---
+title: 'Saline Agri Map - Online Platform'
+author:
+- Dr. Kate Negacz 
+- Babette Bodlaender
+date: '2025'
+resource: salineagrimap.com
+type: Platform
+publisher: Vrije Universiteit Amsterdam
+---
+
+Netherlands Food Partnership (NFP) and Netherlands Water Partnership (NWP) have partnered with the Vrije Universiteit Amsterdam (VU) to develop the Saline Agri Map (SAM). The SAM allows an interactive exploration of projects and initiatives on saline agriculture included in this database. Saline agriculture refers to agricultural endeavors on salt-affected soils. 
+
+The content for Europe, Asia, North Africa, and the Arabian peninsula of the SAM is primarily based on results of the SALAD (Saline AgricuLture for ADaptation) research project. The content for sub-Saharan Africa is based on a VU-led project commissioned by the Sustainable Development Goals Partnership (SDGP), a programme of the Netherlands Enterprise Agency. The latest extension of the map is based on data collection within the COST Action SUSTAIN led by the VU. 
+
+SALAD was a part of the [FOSCERA project](https://doi.org/10.3030/862555)
+
+---
+
+**Read more:** [salineagrimap.com](https://salineagrimap.com)
