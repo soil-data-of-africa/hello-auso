@@ -90,18 +90,18 @@ document.addEventListener("DOMContentLoaded", () => {
           }
         ],
         from: 0,
-        size: 10,
+        size: 20,
         _source: [
-          "Name",
+          "name",
           "short_description",
           "slm_link",
-          "Image",
+          "image",
           "https://qcat.wocat.net/",
           "slm_type",
           "compilers",
-          "Name of institution",
+          "name of institution",
           "date_documentation",
-          "Country",
+          "country",
           "id",
           "repo"
         ],
@@ -110,7 +110,7 @@ document.addEventListener("DOMContentLoaded", () => {
             "bool": {
                 "filter": {
                     "terms": {
-                        "Country.keyword": [
+                        "country.keyword": [
                             selectedCountry
                         ]
                     }
@@ -126,7 +126,8 @@ document.addEventListener("DOMContentLoaded", () => {
       const response = await fetch(endpoint, {
         method: "POST",
         headers: {
-          "Content-Type": "application/json"
+          "Content-Type": "application/json",
+          "Accept": "application/json"
           // "Authorization": "Bearer YOUR_TOKEN"
         },
         body: JSON.stringify(requestBody)
@@ -169,7 +170,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
         const link = document.createElement("a");
         link.href = source.slm_link || "#";
-        link.textContent = source.Name || "Untitled";
+        link.textContent = source.name || "Untitled";
 
         heading.appendChild(link);
 
